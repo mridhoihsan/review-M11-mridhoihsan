@@ -52,3 +52,8 @@ Pada uji coba di Google Colab, dibuat simulasi **Klasifikasi Dokumen Hukum Indon
 
 **Catatan kendala/error:**
 > Jika terjadi *mismatch* atau peringatan *library* saat menjalankan notebook, pastikan seluruh sel dijalankan berurutan dari atas dan *package* seperti `scikit-learn` serta `seaborn` sudah terpasang.
+
+## 9. Sumber
+- Chalkidis, I., Fergadiotis, M., Malakasiotis, P., Aletras, N., & Androutsopoulos, I. (2020). *LEGAL-BERT: The Muppets straight out of Law School*. Findings of the Association for Computational Linguistics: EMNLP 2020. [https://doi.org/10.18653/v1/2020.findings-emnlp.261](https://doi.org/10.18653/v1/2020.findings-emnlp.261)
+- Repositori GitHub LexGLUE (Coastal NLP): [https://github.com/coastalcph/lex-glue](https://github.com/coastalcph/lex-glue)
+- Notebook Google Colab Uji Coba: [Klasifikasi Dokumen Hukum Indonesia](https://colab.research.google.com/drive/1n1SUC3es-KdQDbhOY1mI_lwGTYTZB8kR?usp=sharing)
